@@ -15,7 +15,6 @@ load_dotenv()
 
 bitmind_key = os.getenv("BITMIND_API_KEY")
 print(f"🔑 Bitmind Key Loaded: {'YES' if bitmind_key else 'NO'}")
-print(f"🔑 Key starts with: {bitmind_key[:10] if bitmind_key else 'None'}")
 
 # 3. CREATE THE APP INSTANCE (THIS MUST COME BEFORE USING @app)
 app = FastAPI(title="AEGIS Backend", description="Shield against synthetic identity fraud.")
